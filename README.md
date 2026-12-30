@@ -6,11 +6,15 @@
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 
+[![Acessar aplicação](https://img.shields.io/badge/Acessar_Aplicação-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://racha-ai-seven.vercel.app/)
+
 ## 📌 Sobre o projeto
 
 O Racha Aí é uma aplicação web desenvolvida para simplificar o gerenciamento e a divisão de despesas compartilhadas entre amigos, familiares e grupos.
 
 O projeto surgiu da necessidade de facilitar a organização de gastos em situações cotidianas, como viagens, restaurantes, festas e encontros, reduzindo a necessidade de cálculos manuais.
+
+Projeto acadêmico desenvolvido para a disciplina de Construção de Aplicações Web (2CAW), do curso de Análise e Desenvolvimento de Sistemas da FAETERJ.
 
 ## 🎯 Funcionalidades
 
@@ -32,7 +36,7 @@ O projeto surgiu da necessidade de facilitar a organização de gastos em situa�
 ### Resultado do cálculo
 | Resultado |
 |:---:|
-| ![Resultado](public/calculo.png) |
+| <img src="public/calculo.png" width="440" alt="Resultado do cálculo"> |
 
 ## 🛠️ Tecnologias utilizadas
 
