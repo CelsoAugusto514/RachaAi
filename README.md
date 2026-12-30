@@ -21,6 +21,18 @@ O projeto surgiu da necessidade de facilitar a organização de gastos em situa�
 - Cálculo do valor individual por pessoa.
 - Alternância entre tema claro e escuro.
 
+## 📸 Demonstração
+
+### Interface inicial
+
+| Tema claro | Tema escuro |
+|:---:|:---:|
+| ![Tema claro](public/home2.png) | ![Tema escuro](public/home.png) |
+
+### Resultado do cálculo
+
+![Resultado](public/calculo.png)
+
 ## 🛠️ Tecnologias utilizadas
 
 | Tecnologia | Finalidade |
