@@ -12,14 +12,14 @@ O Racha Aí é uma aplicação web desenvolvida para simplificar o gerenciamento
 
 O projeto surgiu da necessidade de facilitar a organização de gastos em situações cotidianas, como viagens, restaurantes, festas e encontros, reduzindo a necessidade de cálculos manuais.
 
-## 🎯 Objetivos e funcionalidades
+## 🎯 Funcionalidades
 
-- Gerenciamento de despesas compartilhadas.
-- Organização dos participantes.
-- Divisão de valores entre pessoas.
-- Cálculo dos valores individuais.
-- Simplificação do controle de pagamentos.
-- Interface intuitiva e de fácil utilização.
+- Inserção do valor total da conta.
+- Seleção da quantidade de pessoas.
+- Cálculo de gorjeta com percentuais predefinidos.
+- Personalização do percentual de gorjeta.
+- Cálculo do valor individual por pessoa.
+- Alternância entre tema claro e escuro.
 
 ## 🛠️ Tecnologias utilizadas
 
