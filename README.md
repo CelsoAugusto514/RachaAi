@@ -30,8 +30,8 @@ O projeto surgiu da necessidade de facilitar a organização de gastos em situa�
 | ![Tema claro](public/home2.png) | ![Tema escuro](public/home.png) |
 
 ### Resultado do cálculo
-
-![Resultado](public/calculo.png)
+|:---:|
+| ![Resultado](public/calculo.png) |
 
 ## 🛠️ Tecnologias utilizadas
 
